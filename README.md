@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Trisharan
 
-<!--
-**Trisharan1/Trisharan1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer building web applications and open-source tools.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Portfolio Website](https://github.com/Trisharan1/portfolio-website) - Personal portfolio and project showcase
+- [Fake News Detection](https://github.com/Trisharan1/fack-news-detection) - Project focused on detecting and raising awareness about fake news
+- [APK Explorer & Editor](https://github.com/Trisharan1/APK-Explorer-Editor) - Java-based open-source tool for exploring Android APK files
+
+## About
+
+I am interested in practical software projects spanning web development, mobile tooling, and digital awareness initiatives.
+
+## Connect
+
+- GitHub: [@Trisharan1](https://github.com/Trisharan1)
